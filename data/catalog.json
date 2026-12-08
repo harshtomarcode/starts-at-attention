@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:42:36.025651+00:00",
+  "updatedAt": "2026-12-08T02:17:39.625991+00:00",
   "policy": {
     "version": 6,
     "cutoff": 19.502842,
@@ -311,18 +311,18 @@
     "provider": "Semantic Scholar",
     "matched": 0,
     "checked": 0,
-    "requested": 42582,
-    "totalEligible": 46194,
+    "requested": 42607,
+    "totalEligible": 46219,
     "notDue": 3612,
     "budget": 1000,
     "complete": false,
     "rateLimited": true,
     "error": "Citation provider HTTP 429",
-    "remaining": 42582,
-    "at": "2026-12-06T20:42:36.025651+00:00"
+    "remaining": 42607,
+    "at": "2026-12-08T02:17:39.625991+00:00"
   },
   "lastRun": {
-    "at": "2026-12-06T20:42:36.025651+00:00",
+    "at": "2026-12-08T02:17:39.625991+00:00",
     "discovery": true,
     "citationRefresh": true
   },
@@ -334,18 +334,18 @@
   },
   "discovery": {
     "source": "DataCite / arXiv",
-    "scanned": 3000,
+    "scanned": 1184,
     "added": 0,
-    "skipped": 350,
-    "windowComplete": false,
+    "skipped": 122,
+    "windowComplete": true,
     "totalInWindow": 4184,
     "error": null,
     "rateLimited": false,
     "windowBegin": "2026-12-01",
     "windowEnd": "2026-12-06",
-    "latestPublicationDate": "2026-12-02",
-    "nextOffset": 0,
-    "at": "2026-12-06T20:42:36.025651+00:00"
+    "latestPublicationDate": "2026-12-03",
+    "nextOffset": null,
+    "at": "2026-12-08T02:17:39.625991+00:00"
   },
   "citationEnrichment": {
     "at": "2026-09-08T01:22:30.827023+00:00",
@@ -361,22 +361,22 @@
     "reason": "Expand recent systems and LLM learning coverage; retain factual citations separately from editorial prerequisites."
   },
   "authorRefresh": {
-    "at": "2026-12-06T20:42:36.025651+00:00",
-    "requestedPapers": 45377,
+    "at": "2026-12-08T02:17:39.625991+00:00",
+    "requestedPapers": 45402,
     "checkedPapers": 0,
     "matchedPapers": 0,
-    "requestedProfiles": 52826,
+    "requestedProfiles": 52821,
     "checkedProfiles": 0,
     "matchedProfiles": 0,
     "paperBudget": 500,
     "profileBudget": 5000,
     "cachedProfiles": 29224,
-    "error": "<urlopen error api.semanticscholar.org is cooling down until 2026-12-06T21:42:58.020411+00:00>"
+    "error": "<urlopen error api.semanticscholar.org is cooling down until 2026-12-08T03:18:06.514188+00:00>"
   },
   "selectionCalibration": {
-    "at": "2026-12-06T20:42:36.025651+00:00",
+    "at": "2026-12-08T02:17:39.625991+00:00",
     "targetVisible": 650,
-    "visibleCount": 665,
+    "visibleCount": 666,
     "baseCutoff": 19.502842,
     "categoryCutoffs": {
       "systems": 4.875711,
@@ -389,7 +389,7 @@
     "cohorts": {
       "mature": {
         "guide": 475,
-        "visibleCount": 491,
+        "visibleCount": 492,
         "baseCutoff": 0.795455,
         "categoryCutoffs": {
           "systems": 0.198864,
@@ -420,46 +420,46 @@
       "limit": 40,
       "months": {
         "2026-09": {
-          "baseCutoff": 77.5725,
+          "baseCutoff": 77.3292,
           "categoryCutoffs": {
-            "systems": 19.393125,
-            "text": 77.5725,
-            "vision": 85.32975,
-            "robotics": 69.81525,
-            "benchmarks": 73.693875
+            "systems": 19.3323,
+            "text": 77.3292,
+            "vision": 85.06212,
+            "robotics": 69.59628,
+            "benchmarks": 73.46274
           },
           "visibleCount": 39
         },
         "2026-10": {
-          "baseCutoff": 91.7866,
+          "baseCutoff": 91.5128,
           "categoryCutoffs": {
-            "systems": 22.94665,
-            "text": 91.7866,
-            "vision": 100.96526,
-            "robotics": 82.60794,
-            "benchmarks": 87.19727
+            "systems": 22.8782,
+            "text": 91.5128,
+            "vision": 100.66408,
+            "robotics": 82.36152,
+            "benchmarks": 86.93716
           },
           "visibleCount": 36
         },
         "2026-11": {
-          "baseCutoff": 58.2112,
+          "baseCutoff": 58.044,
           "categoryCutoffs": {
-            "systems": 14.5528,
-            "text": 58.2112,
-            "vision": 64.03232,
-            "robotics": 52.39008,
-            "benchmarks": 55.30064
+            "systems": 14.511,
+            "text": 58.044,
+            "vision": 63.8484,
+            "robotics": 52.2396,
+            "benchmarks": 55.1418
           },
           "visibleCount": 37
         },
         "2026-12": {
-          "baseCutoff": 5.5252,
+          "baseCutoff": 7.2131,
           "categoryCutoffs": {
-            "systems": 1.3813,
-            "text": 5.5252,
-            "vision": 6.07772,
-            "robotics": 4.97268,
-            "benchmarks": 5.24894
+            "systems": 1.803275,
+            "text": 7.2131,
+            "vision": 7.93441,
+            "robotics": 6.49179,
+            "benchmarks": 6.852445
           },
           "visibleCount": 11
         }
@@ -468,25 +468,25 @@
     "categoryCounts": {
       "benchmarks": 68,
       "robotics": 58,
-      "systems": 167,
+      "systems": 168,
       "text": 235,
       "vision": 137
     }
   },
   "pipelineStatus": {
-    "trackedCount": 46195,
-    "visibleCount": 665,
-    "latestTrackedDate": "2026-12-03",
+    "trackedCount": 46220,
+    "visibleCount": 666,
+    "latestTrackedDate": "2026-12-04",
     "latestVisibleDate": "2026-12-03",
     "recentWindowDays": 14,
-    "recentTrackedCount": 6866,
-    "recentVisibleCount": 27,
-    "recentMissingReputation": 6462,
-    "recentMissingReferences": 5880,
+    "recentTrackedCount": 5963,
+    "recentVisibleCount": 24,
+    "recentMissingReputation": 5688,
+    "recentMissingReferences": 5485,
     "recentExclusions": {
-      "Awaiting qualifying citation or reputation evidence": 3160,
-      "Below category cutoff": 3631,
-      "Below crowded-month category cutoff": 35,
+      "Awaiting qualifying citation or reputation evidence": 2645,
+      "Below category cutoff": 3256,
+      "Below crowded-month category cutoff": 25,
       "No connection to the visible graph yet": 13
     },
     "entered": 1,
@@ -494,18 +494,28 @@
   },
   "huggingFaceDiscovery": {
     "source": "Hugging Face Daily Papers",
-    "scanned": 398,
-    "added": 0,
+    "scanned": 284,
+    "added": 25,
     "skipped": 0,
-    "windowComplete": true,
-    "windowEnd": "2026-12-06",
-    "latestPublicationDate": "2026-12-03",
-    "error": null,
+    "windowComplete": false,
+    "windowEnd": "2026-12-08",
+    "latestPublicationDate": "2026-12-04",
+    "error": "Hugging Face discovery unavailable: HTTP Error 400: Bad Request",
     "rateLimited": false,
-    "cursor": null,
-    "at": "2026-12-06T20:42:36.025651+00:00"
+    "cursor": {
+      "date": "2026-12-08",
+      "end": "2026-12-08",
+      "page": 0,
+      "offset": 0
+    },
+    "at": "2026-12-08T02:17:39.625991+00:00"
   },
-  "huggingFaceDiscoveryCursor": null,
+  "huggingFaceDiscoveryCursor": {
+    "date": "2026-12-08",
+    "end": "2026-12-08",
+    "page": 0,
+    "offset": 0
+  },
   "huggingFaceEnrichment": {
     "at": "2026-09-15T01:51:18.055604+00:00",
     "paperCount": 133,
@@ -537,51 +547,46 @@
   "requestState": {
     "api.semanticscholar.org": {
       "lastStatus": 429,
-      "lastAttemptAt": "2026-12-06T20:42:57.901208+00:00",
+      "lastAttemptAt": "2026-12-08T02:18:06.351159+00:00",
       "requestsThisRun": 1,
       "deferredThisRun": 2,
       "lastSuccessAt": "2026-12-04T20:59:44.528097+00:00",
-      "blockedUntil": "2026-12-06T21:42:58.020411+00:00"
+      "blockedUntil": "2026-12-08T03:18:06.514188+00:00"
     },
     "api.datacite.org": {
-      "lastAttemptAt": "2026-12-06T20:42:45.286581+00:00",
-      "requestsThisRun": 3,
+      "lastAttemptAt": "2026-12-08T02:17:49.011568+00:00",
+      "requestsThisRun": 2,
       "lastStatus": 200,
-      "lastSuccessAt": "2026-12-06T20:42:49.086598+00:00",
+      "lastSuccessAt": "2026-12-08T02:17:58.455755+00:00",
       "deferredThisRun": 0
     },
     "huggingface.co": {
-      "lastAttemptAt": "2026-12-06T20:42:55.798749+00:00",
+      "lastAttemptAt": "2026-12-08T02:18:05.091433+00:00",
       "requestsThisRun": 7,
-      "lastStatus": 200,
-      "lastSuccessAt": "2026-12-06T20:42:55.837584+00:00",
+      "lastStatus": 400,
+      "lastSuccessAt": "2026-12-08T02:18:04.135035+00:00",
       "deferredThisRun": 0
     },
     "api.openalex.org": {
-      "lastAttemptAt": "2026-12-06T20:43:15.448463+00:00",
+      "lastAttemptAt": "2026-12-08T02:18:22.753521+00:00",
       "requestsThisRun": 14,
       "lastStatus": 200,
-      "lastSuccessAt": "2026-12-06T20:43:15.607803+00:00",
+      "lastSuccessAt": "2026-12-08T02:18:22.915913+00:00",
       "deferredThisRun": 0
     }
   },
-  "dataCiteDiscoveryCursor": {
-    "begin": "2026-12-01",
-    "end": "2026-12-06",
-    "cursor": "MTc5NjI3NjYxMTAwMCwxMC40ODU1MC9hcnhpdi4yNjEyLjAzMzQ5",
-    "offset": 0
-  },
-  "lastDataCiteDiscoveryAt": "2026-12-04T00:00:00+00:00",
+  "dataCiteDiscoveryCursor": null,
+  "lastDataCiteDiscoveryAt": "2026-12-06T00:00:00+00:00",
   "openAlexRefresh": {
     "provider": "OpenAlex",
-    "at": "2026-12-06T20:42:36.025651+00:00",
-    "requested": 45015,
+    "at": "2026-12-08T02:17:39.625991+00:00",
+    "requested": 44640,
     "checked": 400,
-    "matched": 400,
+    "matched": 389,
     "ambiguous": 0,
-    "rejected": 0,
+    "rejected": 1,
     "budget": 400,
-    "remaining": 44615,
+    "remaining": 44240,
     "rateLimited": false,
     "errors": []
   },
@@ -589,28 +594,28 @@
     "version": 1,
     "collections": {
       "papers": [
-        "catalog/papers-6330ef19154f02b7.jsonl",
-        "catalog/papers-916bf63ca7f2131f.jsonl",
-        "catalog/papers-bd02128a0d5920a7.jsonl",
-        "catalog/papers-82ad0ee59c7c2df0.jsonl",
-        "catalog/papers-311032fe07beb734.jsonl",
-        "catalog/papers-6fe6a05d315fbc71.jsonl",
-        "catalog/papers-ecb7cbc2ea283f89.jsonl",
-        "catalog/papers-246853075f1f803d.jsonl",
-        "catalog/papers-0b034fa850201678.jsonl",
-        "catalog/papers-40e66cbdc150d889.jsonl",
-        "catalog/papers-552f8a5d6715430b.jsonl",
-        "catalog/papers-fa4c0e70efb763d6.jsonl",
-        "catalog/papers-908d435085261cb2.jsonl",
-        "catalog/papers-5b3989af9ca808cc.jsonl",
-        "catalog/papers-6e0b95d9ae97cf6a.jsonl",
-        "catalog/papers-c09d2b854b2885eb.jsonl",
-        "catalog/papers-a41bc3d3893224d3.jsonl",
-        "catalog/papers-bf23535810d5c01c.jsonl",
-        "catalog/papers-30680b8a29839c09.jsonl",
-        "catalog/papers-be12722472d5bd26.jsonl",
-        "catalog/papers-6b410bf6782c3261.jsonl",
-        "catalog/papers-89ac0174faf98568.jsonl"
+        "catalog/papers-b38022ee209405ed.jsonl",
+        "catalog/papers-1fadb1d05812c118.jsonl",
+        "catalog/papers-81e6cf267a5da65b.jsonl",
+        "catalog/papers-29e51e66a7c04c77.jsonl",
+        "catalog/papers-7d519cb89c4c2d2e.jsonl",
+        "catalog/papers-80a04cdb05d29ba8.jsonl",
+        "catalog/papers-64ebcf09565ae1ed.jsonl",
+        "catalog/papers-29e3645d724a9f2b.jsonl",
+        "catalog/papers-a2c4afa693e353f4.jsonl",
+        "catalog/papers-4ac2163bf8e81a18.jsonl",
+        "catalog/papers-b5628bd48c8f44c1.jsonl",
+        "catalog/papers-83cbeadd8bcb12e4.jsonl",
+        "catalog/papers-9ee297e3d721eead.jsonl",
+        "catalog/papers-b2e11689bf5412a4.jsonl",
+        "catalog/papers-97149619d2c32d11.jsonl",
+        "catalog/papers-882bdd64f09cd288.jsonl",
+        "catalog/papers-e2d3e84a82d25432.jsonl",
+        "catalog/papers-dc9d1e2489f296a8.jsonl",
+        "catalog/papers-a531c54a890e0c12.jsonl",
+        "catalog/papers-e5f89f5864ffea4b.jsonl",
+        "catalog/papers-a942ce414228359a.jsonl",
+        "catalog/papers-b36286ab793dc382.jsonl"
       ],
       "authorMetrics": [
         "catalog/authorMetrics-77dabd7efbb188e9.jsonl"
